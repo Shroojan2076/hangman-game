@@ -34,7 +34,8 @@ while "".join(output) != taken_word and count < len(hang) - 1:
             if guess in word_list:
                 for i in range(taken_word.count(guess)):
                     output[word_list.index(guess)] = guess
-                    word_list[word_list.index(guess)] = "_"     # Remove all occurrences of guessed letter from mutable copy
+                    # Remove all occurrences of guessed letter from mutable copy
+                    word_list[word_list.index(guess)] = "_"
                 print('Yay! Correct guess.\n')
             
             else:
